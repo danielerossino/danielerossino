@@ -1,5 +1,5 @@
 # 💫 About Me:
-Hey, I'm Daniele! <br><br>Not-so-serious Frontend Software Engineer, focused on Next.js, React and Angular. <br><br>You can checkout my website: [danielerossino.com](https://www.danielerossino.com)<br><br>Also, I love building animated, accessible and performant components<br>on [Random Access Components](https://www.racui.dev).<br><br><br>
+Hey, I'm Daniele! <br><br>Not-so-serious Frontend Software Engineer, focused on Next.js, React and Angular. <br><br>You can checkout my website: [danielerossino.com](https://www.danielerossino.com)<br><br>Also, I love building animated, accessible and performant components<br>on [Springr](https://www.springr.dev).<br><br><br>
 
 
 ## 🌐 Socials:
